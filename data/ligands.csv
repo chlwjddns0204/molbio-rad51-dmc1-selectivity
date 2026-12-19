@@ -1,0 +1,10 @@
+﻿ligand_id,ligand_name,CID,MW,XLogP,group,SMILES,기전 메모 (PubMed 재확인 권장)
+L01,CAM833,155387716,529.0,2.8,A_PPI_FxxA,C[C@@H](C1=C(C=C(C=C1)OC)Cl)NC(=O)[C@@H]2C[C@H](CN2C(=O)CNC(=O)C3=NC4=C(C=C3)C=C(C=C4)F)O,"BRC FxxA 포켓 오르토스테릭 PPI 저해제 (Scott 2021, Kd 366 nM)"
+L02,IBR2,4664423,400.5,4.5,A_PPI_FxxA,C1=CC=C(C=C1)CS(=O)(=O)N2C=CC3=CC=CC=C3C2C4=CNC5=CC=CC=C54,RAD51 다량체화 방해 보고
+L03,B02,5738263,339.4,3.4,B_filament,C1=CC=C(C=C1)CN2C(=NC3=CC=CC=C3C2=O)/C=C/C4=CN=CC=C4,RAD51-ssDNA 결합 및 가닥교환 저해
+L04,RI-1,1074953,361.6,3.1,B_filament,C1COCCN1C2=C(C(=O)N(C2=O)C3=CC(=C(C=C3)Cl)Cl)Cl,RAD51 Cys319 공유결합형 저해제
+L05,Chicago Sky Blue 6B,17461,904.9,3.6,B_filament,COC1=C(C=CC(=C1)C2=CC(=C(C=C2)N=NC3=C(C4=C(C=C3)C(=CC(=C4N)S(=O)(=O)O)S(=O)(=O)O)O)OC)N=NC5=C(C6=C(C=C5)C(=CC(=C6N)S(=O)(=O)O)S(=O)(=O)O)O,HTS 유래 RAD51 저해제 (free acid form)
+L06,DIDS,40600,454.5,4.5,B_filament,C1=CC(=C(C=C1N=C=S)S(=O)(=O)O)C=CC2=C(C=C(C=C2)N=C=S)S(=O)(=O)O,스틸벤 이설폰산계 RAD51 저해제
+L07,Halenaquinone,370346,332.3,2.5,B_filament,C[C@@]12CCC(=O)C3=COC(=C31)C(=O)C4=C2C=C5C(=O)C=CC(=O)C5=C4,해면 유래 천연물 RAD51 저해제
+L08,RS-1,1039737,524.2,4.6,C_control,C1=CC=C(C=C1)CNS(=O)(=O)C2=C(C=CC(=C2)C(=O)NC3=CC=C(C=C3)Br)Br,RAD51 활성화제(stimulator) — 역방향 대조군
+L09,6-Hydroxydopa,107794,213.19,-2.5,C_control,C1=C(C(=CC(=C1O)O)O)CC(C(=O)O)N,RAD52 알로스테릭 저해제 — off-target 대조군
