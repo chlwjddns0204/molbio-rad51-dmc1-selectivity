@@ -1,0 +1,19 @@
+ligand_id,ligand_name,group,target,MW,affinity_pred_value,binder_probability
+L01,CAM833,A_PPI_FxxA,RAD51,529.0,-0.4,0.696
+L01,CAM833,A_PPI_FxxA,DMC1,529.0,-0.841,0.323
+L02,IBR2,A_PPI_FxxA,RAD51,400.5,-0.09,0.503
+L02,IBR2,A_PPI_FxxA,DMC1,400.5,-0.508,0.889
+L03,B02,B_filament,RAD51,339.4,0.445,0.328
+L03,B02,B_filament,DMC1,339.4,0.443,0.351
+L04,RI-1,B_filament,RAD51,361.6,-0.15,0.492
+L04,RI-1,B_filament,DMC1,361.6,0.095,0.502
+L05,Chicago Sky Blue 6B,B_filament,RAD51,904.9,0.241,0.516
+L05,Chicago Sky Blue 6B,B_filament,DMC1,904.9,0.255,0.574
+L06,DIDS,B_filament,RAD51,454.5,0.352,0.541
+L06,DIDS,B_filament,DMC1,454.5,0.233,0.53
+L07,Halenaquinone,B_filament,RAD51,332.3,0.36,0.598
+L07,Halenaquinone,B_filament,DMC1,332.3,0.379,0.594
+L08,RS-1,C_control,RAD51,524.2,0.88,1.0
+L08,RS-1,C_control,DMC1,524.2,0.761,0.663
+L09,6-Hydroxydopa,C_control,RAD51,213.19,1.007,0.65
+L09,6-Hydroxydopa,C_control,DMC1,213.19,0.577,0.443

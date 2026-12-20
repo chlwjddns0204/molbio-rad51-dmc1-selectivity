@@ -1,0 +1,10 @@
+Alignment length      : 326
+Identities            : 176 (54.0%)
+Positives (similar)   : 227 (69.6%)
+Query cover (RAD51)   : 95.6%
+Score                 : 860.0
+
+--- PhePP-binding loop region ---
+RAD51 170-190: RLLAVAERYGLSGSDVLDNVA
+DMC1  170-190: LRDIADRFNVDHDAVLDNVLY
+RAD51 178-181: YGLS  / DMC1 177-180: FNVD
