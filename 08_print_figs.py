@@ -188,20 +188,27 @@ ax.axhline(overall, color=TEXT2, lw=0.8, ls="--", zorder=1)
 ax.text(pos[0] + 4, overall + 2.5, f"overall {overall:.1f}%", fontsize=6.8,
         color=TEXT2, va="bottom")
 for a_, b_, c_ in [(160, 175, AQUA), (174, 185, ORANGE), (186, 200, AQUA)]:
-    ax.add_patch(Rectangle((a_, 0), b_ - a_, 108, color=c_, alpha=0.18, zorder=2))
+    ax.add_patch(Rectangle((a_, 0), b_ - a_, 116, color=c_, alpha=0.18, zorder=2))
     ax.plot([a_, b_], [wid(a_, b_)] * 2, color=c_, lw=2.2, solid_capstyle="butt", zorder=4)
 ax.annotate("PhePP loop\nRAD51 178-YGLS-181\nDMC1  177-FNVD-180",
-            xy=(181, wid(174, 185)), xytext=(216, 97), fontsize=6.8, color=TEXT,
+            xy=(181, wid(174, 185)), xytext=(216, 105), fontsize=6.8, color=TEXT,
             ha="left", va="top", linespacing=1.25,
             arrowprops=dict(arrowstyle="-|>", color=ORANGE, lw=1.1,
                             connectionstyle="arc3,rad=-0.25"))
 ax.text(167, 75, "69%", ha="center", fontsize=6.8, color=TEXT)
 ax.text(193, 73, "67%", ha="center", fontsize=6.8, color=TEXT)
 ax.text(179.5, 29, "25%", ha="center", fontsize=7.2, color=TEXT, fontweight="bold")
-ax.set_xlim(pos[0], pos[-1]); ax.set_ylim(0, 110)
+from matplotlib.lines import Line2D
+from matplotlib.patches import Patch as _Patch
+ax.legend(handles=[_Patch(facecolor=ORANGE, alpha=0.18, label="PhePP loop (174-185)"),
+                   _Patch(facecolor=AQUA, alpha=0.18, label="flanking regions"),
+                   Line2D([0],[0], color=TEXT2, lw=0.8, ls="--", label="overall identity")],
+          loc="lower center", bbox_to_anchor=(0.5, 1.0), ncol=3, fontsize=6.4,
+          frameon=False, handlelength=1.6, columnspacing=1.4, handletextpad=0.5)
+ax.set_xlim(pos[0], pos[-1]); ax.set_ylim(0, 118)
 ax.set_xlabel("RAD51 residue number")
 ax.set_ylabel(f"local identity (%)\n{W}-residue window")
-ax.set_title("PhePP loop is a conservation minimum between conserved flanks", pad=6)
+ax.set_title("PhePP loop is a conservation minimum between conserved flanks", pad=18)
 ax.grid(True, axis="y"); ax.set_axisbelow(True)
 fig.savefig(OUT + "p0_identity.png"); plt.close(fig)
 print("identity profile saved")
